@@ -1,6 +1,6 @@
 # Image Captioning AI
 
-A Streamlit web app that generates intelligent captions for images using a CNN + Transformer model.
+A Streamlit web app that generates intelligent captions for images using a CNN + Transformer model(From Scratch).
 
 ## Features
 
@@ -36,4 +36,5 @@ To deploy:
 2. Upload your model.pt file
 3. Upload an image
 4. Adjust Top-K sampling if needed
+
 5. Click "Generate Caption"
